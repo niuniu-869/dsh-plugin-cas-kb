@@ -29,6 +29,10 @@
       "patch": "./cordis.patch.yml"
     }
   },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "license": "MIT",
   "homepage": "https://open.accountingllm.site",
   "repository": {

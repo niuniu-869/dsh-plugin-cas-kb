@@ -1,3 +1,5 @@
 node_modules/
 *.tgz
 .DS_Store
+# 放 _authToken 的地方，绝不入库
+.npmrc
