@@ -8,9 +8,11 @@ Small Enterprises (ASSE) and Chinese tax law — plus a skill that keeps the mod
 citing articles it never read.
 
 Backed by the [Quaesto open accounting knowledge base](https://open.accountingllm.site):
-59 CAS documents, 20 interpretations, ASSE, the VAT / CIT / IIT laws with their
-implementing regulations, and 44 step-by-step decision procedures anchored to source
-articles. No account, no API key, read-only.
+53 addressable documents — 43 CAS standards (59 source texts once superseded versions are
+counted), ASSE with the enterprise size-classification rules, and 8 tax laws and
+implementing regulations — 1,832 articles in total, of which 50 documents also carry
+step-by-step decision procedures (1,681 steps) anchored to those articles. No account, no
+API key, read-only.
 
 ## What you get
 
@@ -78,13 +80,15 @@ definition of qualifying revenue lives in the announcement layer this base does 
 - **Article layer** — transcripts of official releases (casc.org.cn, gov.cn,
   fgk.chinatax.gov.cn) with source URL, fetch time and content hash. Historical versions
   are kept separately; superseded documents are labelled.
-- **Judgment layer** — 44 decision procedures, all AI-generated and **not reviewed by a
-  CPA**. They pass automated gates (article numbers must exist, every figure must appear
-  verbatim in the article it cites, cross-references must resolve), which catches fabricated
-  citations but does not make them professional advice.
+- **Judgment layer** — 50 decision procedures / 1,681 steps, all AI-generated and **not
+  reviewed by a CPA**; every one is served flagged `requires_human_confirmation`. They pass
+  automated gates (article numbers must exist, every figure must appear verbatim in the
+  article it cites, cross-references must resolve), which catches fabricated citations but
+  does not make them professional advice.
 - **Not included**: the tax announcement layer (circulars and administrative notices — this
   is where most current preferential rates live), CAS application guidance and Q&A, and any
-  copyrighted publication.
+  copyrighted publication. Standard interpretations are cited from within decision steps but
+  are not yet addressable as documents of their own.
 
 ## Configuration
 
