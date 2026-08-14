@@ -44,17 +44,14 @@ matter:
 ## Install
 
 ```sh
-dsh plugin --profile <name> add dsh-plugin-cas-kb
-```
-
-Or straight from git, pinned to a commit:
-
-```sh
 dsh plugin --profile <name> add github:niuniu-869/dsh-plugin-cas-kb#<sha>
 ```
 
-The package ships plain ESM — no build step, so a git install needs no `allowBuilds`
-authorization.
+The package ships plain ESM with no build scripts, so a git install runs nothing on your
+machine and needs no `allowBuilds` authorization. Pinning the commit keeps later pushes from
+silently changing what you run.
+
+Not on npm yet.
 
 ## Verified run
 

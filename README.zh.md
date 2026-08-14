@@ -35,16 +35,13 @@
 ## 安装
 
 ```sh
-dsh plugin --profile <name> add dsh-plugin-cas-kb
-```
-
-或直接从 git 装（建议锁 commit）：
-
-```sh
 dsh plugin --profile <name> add github:niuniu-869/dsh-plugin-cas-kb#<sha>
 ```
 
-包内是纯 ESM，没有构建步骤，所以 git 安装不需要 `allowBuilds` 授权。
+包内是纯 ESM 且没有任何构建脚本，所以 git 安装不会在你机器上执行任何代码，也不需要
+`allowBuilds` 授权。锁 commit 是为了让之后的推送不能悄悄改变你实际运行的内容。
+
+尚未发布到 npm。
 
 ## 实测记录
 
